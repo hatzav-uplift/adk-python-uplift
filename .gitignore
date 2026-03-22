@@ -116,3 +116,6 @@ CLAUDE.md
 .rooignore
 .bolt/
 .v0/
+
+# Service account key files — NEVER commit
+*-key.json
